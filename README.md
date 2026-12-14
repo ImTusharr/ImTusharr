@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/assets/header.svg" width="100%" alt="Tushar Dhamecha header" />
+<img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/header.svg" width="100%" alt="Tushar Dhamecha header" />
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/ImTusharr">
-  <img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/assets/typing.svg" width="720" alt="Typing intro" />
+  <img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/typing.svg" width="720" alt="Typing intro" />
 </a>
 
 <br/>
@@ -247,6 +247,6 @@ I'm always open to connecting with developers, learning from others, and discuss
 
 <sub><i>Thanks for stopping by 👋 — let's build something great together</i></sub>
 
-<img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/assets/footer.svg" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/footer.svg" width="100%" alt="footer" />
 
 </div>
