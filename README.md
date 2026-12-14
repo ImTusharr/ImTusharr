@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0F172A,45:1D4ED8,100:06B6D4&text=Tushar%20Dhamecha&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Junior%20Full%20Stack%20Developer%20%C2%B7%20Backend%20%C2%B7%20Data%20%26%20AI&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="Tushar Dhamecha header" />
+<img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/assets/header.svg" width="100%" alt="Tushar Dhamecha header" />
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/ImTusharr">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&height=50&lines=%3E+Building+practical+software+solutions;%3E+Backend+%26+Full+Stack+Development;%3E+Exploring+Data+Science+and+AI%2FML;%3E+Always+learning%2C+building%2C+improving" alt="Typing intro" />
+  <img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/assets/typing.svg" width="720" alt="Typing intro" />
 </a>
 
 <br/>
@@ -245,8 +245,8 @@ I'm always open to connecting with developers, learning from others, and discuss
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1500&color=64748B&center=true&vCenter=true&width=520&height=30&lines=Thanks+for+stopping+by+%F0%9F%91%8B;Let%27s+build+something+great+together" alt="Footer typing" />
+<sub><i>Thanks for stopping by 👋 — let's build something great together</i></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:06B6D4,45:1D4ED8,100:0F172A&animation=twinkling" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/ImTusharr/ImTusharr/main/assets/footer.svg" width="100%" alt="footer" />
 
 </div>
